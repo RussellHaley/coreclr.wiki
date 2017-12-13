@@ -25,3 +25,23 @@ accept the defaults and add a password.
 commit the changes and then say NO to another user. You will enter the final configuration
 
 press Enter to exit. Say no to more modifications. Do not press reboot. Power off the machine.
+
+
+#YES TO MODIFICATIONS:
+
+sudo vim /etc/rc.conf
+
+Add a line to the file (you can copy the existing em1 line):
+
+ifconfig_em1="DHCP"
+
+save the file then
+
+sudo ifconfig em1 down
+sudo ifconfig em1 up
+
+wait for about 15 seconds and then 
+
+ifconfig 
+
+and check for an address. If it reads 0.0.0.0 then wait for a couple of seconds then ifconfig again.

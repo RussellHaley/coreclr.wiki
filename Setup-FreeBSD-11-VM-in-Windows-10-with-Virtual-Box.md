@@ -5,6 +5,11 @@ https://www.freebsd.org/where.html
 - I used https://download.freebsd.org/ftp/releases/amd64/amd64/ISO-IMAGES/11.1/FreeBSD-11.1-RELEASE-amd64-disc1.iso
 - Download the raw ISO file. The "CD" sized image is enough for this project. 
 
+Items required outside of the scope of this document:
+
+- Your network will require DHCP or you will need to manually configure a static ip address.
+- Putty is not required by highly recommended. Alternatively, you can get a windows installation of ssh here: http://www.mls-software.com/opensshd.html. SSH works as expected, but the shell applications such as cmd and powershell cause things to function a little differently than you would expected
+
 Create New VM
 Machine -> New
 	- Name: fbsd-11.1 (VirtualBox figures out that it's freebsd. Or you can manually change it.)
